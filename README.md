@@ -1,4 +1,4 @@
-# Hi there, I'm MD Kamran Ahil! 👋
+# Hi there, I'm Kamran S Ahil! 👋
 
 ### 👨‍💻 Data Scientist | Machine Learning Engineer | AI Developer
 I specialize in building end-to-end Machine Learning systems, from raw data analysis to deploying Generative AI applications. My portfolio covers **Deep Learning, NLP, Time-Series Forecasting, and Business Analytics**.
